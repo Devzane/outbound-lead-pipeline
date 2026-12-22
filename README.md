@@ -1,5 +1,10 @@
 # OutboundScript — Automated Outbound Lead Generation Pipeline
 
+> **A clean, verified lead list without the manual digging.** Give it a niche and a city. It pulls businesses from Google Maps, finds owner names and emails on their websites, removes duplicates, verifies every address and warms up your sending domain so emails land in the inbox.
+>
+> **Estimated time saved:** about 40 hours per 500 leads, against ~5 minutes to find and check each email by hand. Built for HVAC, commercial real estate and other high-ticket trades.
+
+
 A modular, three-stage Python automation pipeline that sources high-ticket SMB leads from Google Maps, enriches them with owner names and emails scraped directly from company websites, and warms up a new email domain to ensure inbox deliverability before outreach begins. Designed for HVAC, Commercial Real Estate, and other high-ticket trade verticals.
 
 ---
